@@ -1,2 +1,29 @@
-# xAvatarMaker-Android
-Turns any photo in your phone into a PS4 avatar. Fully offline
+# Xavatar Maker v1.0.0
+
+Turn any photo into a PS4 `.xavatar` file — entirely on your device, completely offline.
+
+## 📥 Download & Install
+1. Download the `.apk` file attached below.
+2. On your Android phone, open the downloaded file and allow installation from unknown sources if prompted.
+3. Open the app — no internet connection is required.
+
+## ✨ Features
+- Pick photos from your gallery
+- Crop, drag, pinch-to-zoom, and rotate
+- Circular **Guide** overlay with optional transparent circular cutout
+- Export as **Offline Activated** (full package with `picture` files + `online.json`) or **Local** (lean `avatar` files only)
+- Custom file naming
+- Save directly as `.xavatar` or share to another app
+- Files are usually exported to the download folder (if not then just rename it and search using file explorer)
+
+## 📝 Notes
+- **Camera button is a placeholder** for a future update — use **Gallery** for now.
+- Requires Android 6.0+ (API 23).
+- The app uses the `INTERNET` permission only for its internal local server; it collects and sends no data.
+- Tested with homebrew PS4 avatar tools (PS4-Xplorer / Avatar Changer).
+
+## ⚠️ Disclaimer
+Runs entirely on your device. Not affiliated with Sony or PlayStation. Only use images you have the right to use and for your own console.
+
+---
+Made by [thumb-space](https://github.com/thumb-space)
