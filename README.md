@@ -2,6 +2,8 @@
 
 Turn any photo into a PS4 `.xavatar` file — entirely on your device, completely offline.
 
+| ![Pick photo](pick.jpg) | ![Crop](crop.jpg) | ![splash](splash.jpg) |
+
 ## 📥 Download & Install
 1. Download the `.apk` file attached below.
 2. On your Android phone, open the downloaded file and allow installation from unknown sources if prompted.
