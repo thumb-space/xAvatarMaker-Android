@@ -14,9 +14,9 @@ Turn any photo into a PS4 `.xavatar` file — entirely on your device, completel
 - Export as **Offline Activated** (full package with `picture` files + `online.json`) or **Local** (lean `avatar` files only)
 - Custom file naming
 - Save directly as `.xavatar` or share to another app
-- Files are usually exported to the download folder (if not then just rename it and search using any file explorer)
 
 ## 📝 Notes
+- Files are usually exported to the download folder (if not then just rename it and search using any file explorer)
 - After exporting .xavatar file, Place it in the /data/AVATARS/ folder and use Avatar changer homebrew app or PS4-Xplorer to make the changes.
 - **Camera button is a placeholder** for a future update — use **Gallery** for now.
 - Requires Android 6.0+ (API 23).
