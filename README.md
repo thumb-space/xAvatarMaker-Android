@@ -5,7 +5,7 @@ Turn any photo into a PS4 `.xavatar` file — entirely on your device, completel
 | ![Pick photo](pick.jpg) | ![Crop](crop.jpg) | ![splash](splash.jpg) |
 
 ## 📥 Download & Install
-1. Download the `.apk` file attached below.
+1. 1. Go to the [Releases page](https://github.com/thumb-space/xAvatarMaker-Android/releases) and download the latest `.apk` file.
 2. On your Android phone, open the downloaded file and allow installation from unknown sources if prompted.
 3. Open the app — no internet connection is required.
 
