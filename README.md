@@ -1,6 +1,6 @@
-# Xavatar Maker v1.0.0
+# xAvatar Maker
 
-Turn any photo into a PS4 `.xavatar` file — entirely on your device, completely offline.
+Create custom PS4 avatars directly from your Android phone, completely offline.
 
 ![Pick photo](pick.jpg) ![Crop](crop.jpg) ![splash](splash.jpg) |
 
