@@ -2,7 +2,11 @@
 
 Create custom PS4 avatars directly from your Android phone, completely offline.
 
-![Pick photo](pick.jpg) ![Crop](crop.jpg) ![splash](splash.jpg) |
+## Screenshots
+
+| Photo | Crop | Export |
+| :---: | :---: | :---: |
+| ![Photo](pick.png) | ![Crop](crop.png) | ![Export](export.png) |
 
 ## 📥 Download & Install
 1. Go to the [Releases page](https://github.com/thumb-space/xAvatarMaker-Android/releases) and download the latest `.apk` file.
